@@ -1,0 +1,45 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+# ConveyLinxMonitor.spec is the maintained PyInstaller build config
+# (Phase 12) and is intentionally tracked — do not ignore *.spec broadly.
+
+# Application data (recorded sessions, logs, exported reports)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+/data/
+/logs/
+/exports/
+
+# Local runtime configuration: contains real controller IP addresses and
+# the hardware_commands_enabled safety flag set by whoever last ran the
+# app on this machine — must never be committed (every fresh checkout
+# should start from ApplicationConfig's safe defaults, not a prior
+# tester's saved state).
+/config.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage

@@ -1,0 +1,8 @@
+[project]
+name = "conveylinx-monitor"
+version = "0.1.0"
+description = "PulseRoller ConveyLinx-ERSC-E motor control and data acquisition application"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["conveylinx_monitor/tests"]

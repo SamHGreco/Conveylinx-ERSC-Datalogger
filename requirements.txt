@@ -1,0 +1,22 @@
+# Core GUI
+PySide6>=6.6,<7.0
+
+# Modbus TCP communication
+pymodbus>=3.6,<4.0
+
+# Real-time plotting
+pyqtgraph>=0.13
+
+# Data analysis
+pandas>=2.1
+
+# Excel export
+XlsxWriter>=3.1
+
+# Windows executable packaging
+pyinstaller>=6.3
+
+# Testing
+pytest>=8.0
+pytest-qt>=4.4
+openpyxl>=3.1
